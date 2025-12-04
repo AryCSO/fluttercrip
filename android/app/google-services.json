@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841610916566",
+    "project_id": "fluttercrip-3c225",
+    "storage_bucket": "fluttercrip-3c225.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841610916566:android:9774673079db8f49ca0f77",
+        "android_client_info": {
+          "package_name": "com.example.flutter_cripto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAHk3OVVhUxb68wy9oGDEBvMpcaiY77-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
